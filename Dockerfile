@@ -3,7 +3,7 @@
 # writable Triton cache. Keep MIST_IMAGE on a release that MISFIT supports.
 # The PyTorch base (torch 2.9.1) is pinned in MIST's Dockerfile: newer torch
 # has crashed multi-GPU DDP startup.
-ARG MIST_IMAGE=mistmedical/mist:3.0.0
+ARG MIST_IMAGE=mistmedical/mist:3.1.0
 FROM ${MIST_IMAGE}
 
 # Install MISFIT. The publish workflow passes the release's version, so the

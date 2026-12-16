@@ -8,7 +8,8 @@ All notable changes to MISFIT are listed here, newest first. Releases before
 
 ### Docker
 
-- **The image builds on `mistmedical/mist:3.0.0`** instead of 3.0.0rc0.
+- **The image builds on `mistmedical/mist:3.1.0`** (earlier 3.0.0 and 3.0.0rc0),
+  so it includes Zarr support and MIST 3.1's fixes.
 - **The 0.3.0-alpha image ran BF16 about 3× slower than it should.** Installing
   MISFIT put back the cuDNN 9.10 that PyTorch 2.9 pins, replacing the base
   image's newer cuDNN. The build now upgrades cuDNN again after installing MISFIT
